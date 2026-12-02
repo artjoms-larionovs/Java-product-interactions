@@ -1,5 +1,5 @@
 # Java-product-interactions
-he program processes information
+The program processes information
 about customers and ordered items and is capable of executing the following commands:
 • add
 Enter the customer ID, as well as the item name, price, and quantity, using the keyboard,
